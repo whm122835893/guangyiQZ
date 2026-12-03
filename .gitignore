@@ -17,3 +17,7 @@ __pycache__/
 # 编辑器
 .vscode/
 .idea/
+
+# Vite 缓存
+.vite/
+**/.vite/
