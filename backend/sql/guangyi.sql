@@ -70,10 +70,10 @@ CREATE TABLE IF NOT EXISTS `announcements` (
 
 -- ── 种子数据：与原站真实数据对齐（规则 3/7） ──
 
--- 测试账号（与用户提供账号一致）
+-- 测试账号（凭据已脱敏；本地部署请自行填入测试手机号与 bcrypt 密码哈希）
 INSERT INTO `users` (`phone`, `password`, `nickname`, `invite_code`, `is_idcard`, `status`)
-SELECT '17587881293', '$2y$10$edKR.xsb4XxN9iYNOZSkouaczAQ8cx4J1eiTiw/25j94Eq2f54gGC', '测试账号', 'GYTEST01', 0, 1
-FROM DUAL WHERE NOT EXISTS (SELECT 1 FROM `users` WHERE `phone`='17587881293');
+SELECT '175****1293', '<请填入 bcrypt 密码哈希>', '测试账号', 'GYTEST01', 0, 1
+FROM DUAL WHERE NOT EXISTS (SELECT 1 FROM `users` WHERE `phone`='175****1293');
 
 -- 公告分类（对齐原站样本：4=活动公告、11=寄售公告）
 INSERT INTO `announcement_categories` (`id`, `title`, `sort`)

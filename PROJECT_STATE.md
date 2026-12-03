@@ -91,7 +91,7 @@
 - 后端：`cd backend && nohup php think run --host 0.0.0.0 --port 8000 > /tmp/tp-dev.log 2>&1 &`（若 `php think` 被回收残留，用 `lsof -ti:8000` 找 PID 精确 kill，勿 pkill 误伤 shell）
 - 前端：`nohup pnpm --dir frontend dev > /tmp/vite-dev.log 2>&1 &`（5173，/api 代理 8000）
 - **容错**：后端停机时 `api/request.js` 自动回退 `public/mock/` 实抓快照，市场/公告等只读页不空白（实时价格以快照为准，重启后恢复实时）
-- 测试账号：17587881293 / whm981004；线上预览：`https://a8dfac4cf0cd46b4b.app.workbuddy.host/?sharecode=AVT2XZ34BM`
+- 测试账号：175****1293 / ********（凭据已脱敏，原文见私有记录）；线上预览：`https://a8dfac4cf0cd46b4b.app.workbuddy.host/?sharecode=AVT2XZ34BM`
 
 ## 档案页修复（2026-11-26）
 - 我的藏品两个档案点进去同一个：`collection-library/open()` 曾把 uuid 写死 `6ae44e345a3a9` → 改为按 item.pid 传；`holding-detail` 原写死 `holdingInfo` → 改为 `findHolding(pid)` 按 pid 从 collection 派生（标题/图/编号/序号真实区分，通用文案沿用实抓样本）
