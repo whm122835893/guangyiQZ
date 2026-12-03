@@ -1,0 +1,19 @@
+# 依赖
+node_modules/
+**/node_modules/
+
+# 构建产物
+dist/
+**/dist/
+*.log
+
+# 缓存与临时
+.DS_Store
+__pycache__/
+*.pyc
+.tmp/
+*.tmp
+
+# 编辑器
+.vscode/
+.idea/
